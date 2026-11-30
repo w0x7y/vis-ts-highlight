@@ -2,6 +2,10 @@
 
 tree-sitter syntax highlighting for [vis](https://github.com/martanne/vis). loads compiled `.so` parsers and `highlights.scm` queries, and falls back to vis's lpeg lexer for any language without them
 
+![the same c++ with vis's lpeg lexer and with vis-treesitter](screenshots/compare.png)
+
+the same c++ with vis's own lexer and with vis-treesitter: type names, fields, builtin types and calls get their own colors
+
 ### install
 
 needs vis `0.9` or later, a C compiler, `libtree-sitter` and the Lua headers matching your vis build
