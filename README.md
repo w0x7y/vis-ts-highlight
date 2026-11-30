@@ -1,24 +1,24 @@
-# vis-treesitter
+# vis-ts-highlight
 
-tree-sitter syntax highlighting for [vis](https://github.com/martanne/vis). loads compiled `.so` parsers and `highlights.scm` queries, and falls back to vis's lpeg lexer for any language without them
+tree-sitter syntax highlighting for [vis](https://github.com/martanne/vis), formerly vis-treesitter (renamed to tell it apart from [runitclean's](https://codeberg.org/runitclean/vis-treesitter)). loads compiled `.so` parsers and `highlights.scm` queries, and falls back to vis's lpeg lexer for any language without them
 
-![the same c++ with vis's lpeg lexer and with vis-treesitter](screenshots/compare.png)
+![the same c++ with vis's lpeg lexer and with vis-ts-highlight](screenshots/compare.png)
 
-the same c++ with vis's own lexer and with vis-treesitter: type names, fields, parameters, builtin types and calls get their own colors
+the same c++ with vis's own lexer and with vis-ts-highlight: type names, fields, parameters, builtin types and calls get their own colors
 
 ### install
 
 needs vis `0.9` or later, a C compiler, `libtree-sitter` and the Lua headers matching your vis build
 
 ```sh
-git clone https://github.com/w0x7y/vis-treesitter ~/.config/vis/plugins/vis-treesitter
-make -C ~/.config/vis/plugins/vis-treesitter
+git clone https://github.com/w0x7y/vis-ts-highlight ~/.config/vis/plugins/vis-ts-highlight
+make -C ~/.config/vis/plugins/vis-ts-highlight
 ```
 
 then in `visrc.lua`:
 
 ```lua
-require("plugins/vis-treesitter")
+require("plugins/vis-ts-highlight")
 ```
 
 ### parsers and queries
@@ -34,7 +34,7 @@ parsers (`<lang>.so` or `libtree-sitter-<lang>.so`) and queries (`<lang>/highlig
 ### config
 
 ```lua
-local ts = require("plugins/vis-treesitter")
+local ts = require("plugins/vis-ts-highlight")
 ts.max_size = 512 * 1024 -- fall back to lpeg on bigger files
 table.insert(ts.parser_dirs, 1, "/custom/parsers")
 table.insert(ts.query_dirs, 1, "/custom/queries")
