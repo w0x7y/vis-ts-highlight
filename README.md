@@ -4,7 +4,7 @@ tree-sitter syntax highlighting for [vis](https://github.com/martanne/vis). load
 
 ![the same c++ with vis's lpeg lexer and with vis-treesitter](screenshots/compare.png)
 
-the same c++ with vis's own lexer and with vis-treesitter: type names, fields, builtin types and calls get their own colors
+the same c++ with vis's own lexer and with vis-treesitter: type names, fields, parameters, builtin types and calls get their own colors
 
 ### install
 
