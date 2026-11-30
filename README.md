@@ -44,6 +44,8 @@ ts.styles["type.builtin"] = "fore:cyan"
 
 every capture falls back to `vis.lexers.STYLE_*` so any existing vis theme works out of the box. themes that also define finer tags (`STYLE_TYPE_BUILTIN`, `STYLE_KEYWORD_CONDITIONAL`, `STYLE_KEYWORD_REPEAT`, `STYLE_KEYWORD_RETURN`, `STYLE_PUNCTUATION`, etc.) are picked up automatically
 
+other plugins can color text outside a buffer, like a popup's code, the same way: `ts.styles_for(text, syntax)` gives `{ from, to, style }` byte ranges (`from` counts from 0, `to` is exclusive), or nil when there's no parser for the language. [vis-peek](https://github.com/w0x7y/vis-peek) uses it
+
 ### layout
 
 ```text
